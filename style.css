@@ -22,10 +22,18 @@ h1 span { color: var(--accent); }
 .authors { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 22px; margin: auto; padding: 0; list-style: none; font-size: 15px; font-weight: 500; }
 .university-logo { display: block; width: 178px; margin: 22px auto 30px; }
 .university-logo img { width: 100%; height: auto; filter: brightness(0); }
-.resources { display: flex; justify-content: center; gap: 12px; }
+.resources { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 .pill { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 21px; min-height: 46px; background: #eff3fd; border-radius: 100px; text-decoration: none; font-size: 15px; color: #104fc6; font-weight: 600; transition: background .2s; }
 .pill:first-child { background: var(--accent); color: white; }
-.pill:hover { background: #e1eaff; }
+a.pill:hover { background: #e1eaff; }
+.code-status { background: #f3f4f6; color: var(--muted); font-weight: 500; }
+.simulator { display: block; width: 100%; height: auto; aspect-ratio: 16/9; min-height: 440px; border: 0; border-radius: 16px; background: #f3f5f9; }
+.announcement-list { list-style: none; margin: 28px 0 0; padding: 0; text-align: left; }
+.announcement-list li { display: grid; grid-template-columns: 130px 1fr; gap: 24px; padding: 19px 20px; font-size: 16px; }
+.announcement-list li:first-child { background: #f3f6fd; border-radius: 12px; }
+.announcement-list li > div { font-size: 14px; font-weight: 600; }
+.announcement-list time { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; color: var(--muted); }
+.announcement-list a { font-weight: 600; }
 .pill:first-child:hover { background: #084cca; }
 .section,.experiment { padding-block: var(--space); border-bottom: 1px solid var(--line); text-align: center; }
 h2 { font-size: clamp(28px,3.1vw,40px); }
@@ -84,7 +92,10 @@ nav .brand { font-size: 14px; gap: 5px; }
 h1 span { display: block; margin-bottom: 6px; }
 .authors { font-size: 13px; gap: 6px 14px; max-width: 350px; }
 .university-logo { width: 154px; }
-.resources { gap: 8px; }
+.resources { display: grid; grid-template-columns: repeat(2,1fr); max-width: 370px; margin: auto; gap: 8px; }
+.announcement-list li { grid-template-columns: 1fr; gap: 6px; padding: 16px; }
+.announcement-list time { display: inline; margin-left: 12px; }
+.simulator { min-height: 500px; }
 .pill { padding: 0 12px; font-size: 13px; gap: 5px; }
 .comparison-tabs { grid-template-columns: 1fr 1fr; border-radius: 20px; max-width: 360px; }
 .pair-labels { font-size: 13px; }
@@ -95,7 +106,7 @@ h1 span { display: block; margin-bottom: 6px; }
 nav { flex-direction: column; }
 nav a { min-height: 36px; }
 html { scroll-padding-top: 76px; }
-.resources { flex-direction: column; }
+.resources { grid-template-columns: 1fr; }
 .comparison-tabs { grid-template-columns: 1fr; }
 footer,.references { overflow-wrap: anywhere; }
 }
