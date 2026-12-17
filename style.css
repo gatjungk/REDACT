@@ -110,3 +110,4 @@ html { scroll-padding-top: 76px; }
 .comparison-tabs { grid-template-columns: 1fr; }
 footer,.references { overflow-wrap: anywhere; }
 }
+html:has(#take-control:target) { scroll-behavior: auto; }
