@@ -27,6 +27,14 @@ h1 span { color: var(--accent); }
 .pill:first-child { background: var(--accent); color: white; }
 a.pill:hover { background: #e1eaff; }
 .code-status { background: #f3f4f6; color: var(--muted); font-weight: 500; }
+#take-control { container-type: inline-size; }
+.location-hint { margin: 0 0 12px; color: var(--muted); font-size: 15px; text-wrap: balance; }
+.location-hint strong, .location-hint kbd { color: var(--ink); font: inherit; font-weight: 600; }
+.location-hint span:first-child { display: none; }
+@container (max-width: 700px) {
+  .location-hint span:first-child { display: inline; }
+  .location-hint span:last-child { display: none; }
+}
 .simulator { display: block; width: 100%; height: auto; aspect-ratio: 16/9; min-height: 440px; border: 0; border-radius: 16px; background: #f3f5f9; }
 .announcement-list { list-style: none; margin: 28px 0 0; padding: 0; text-align: left; }
 .announcement-list li { display: grid; grid-template-columns: 130px 1fr; gap: 24px; padding: 19px 20px; font-size: 16px; }
